@@ -194,7 +194,12 @@ function renderPlaylist() {
   playlistEl.innerHTML = '';
   songs.forEach((song, index) => {
     const li = document.createElement('li');
-    li.innerHTML = `<span>${song.title}</span> <small>${song.artist}</small>`;
+    // textContent em vez de innerHTML: o texto vem da API e nunca é interpretado como HTML
+    const titleEl = document.createElement('span');
+    titleEl.textContent = song.title;
+    const artistEl = document.createElement('small');
+    artistEl.textContent = song.artist;
+    li.append(titleEl, ' ', artistEl);
     
     // Clique na lista troca a música diretamente
     li.addEventListener('click', () => {
