@@ -6,6 +6,10 @@ Player de música para navegador feito com **HTML, CSS e JavaScript puro**, sem 
 
 **▶️ [Testar online](https://ryan-sf-tech.github.io/soundpulse-player/)**
 
+| Tema escuro | Tema claro |
+|---|---|
+| ![Tema escuro](docs/tema-escuro.jpg) | ![Tema claro](docs/tema-claro.jpg) |
+
 ## Funcionalidades
 
 - **Busca em tempo real** na API do iTunes, com espera de 600 ms depois da digitação (debounce) para não disparar uma requisição a cada tecla
@@ -15,6 +19,7 @@ Player de música para navegador feito com **HTML, CSS e JavaScript puro**, sem 
 - **Tema claro e escuro** com variáveis CSS
 - **Media Session API:** título, artista e capa aparecem nos controles de mídia do sistema, e as teclas de mídia do teclado funcionam
 - Toca a próxima faixa automaticamente quando uma termina
+- Textos vindos da API inseridos com `textContent`, nunca interpretados como HTML
 
 ## Tecnologias
 
